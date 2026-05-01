@@ -42,6 +42,7 @@ Follow these steps to set up the project locally:
    - The application locale is set to `ar` (Arabic) in `.env`, which forces Filament into RTL mode.
    - Look at the various chart widgets on the dashboard (Bar, Line, Pie, etc.).
    - Notice that the charts are not centered within their containers, specifically in RTL mode.
+   - **Note**: If you change `APP_LOCALE=en` in `.env`, the charts will be correctly centered in LTR mode.
 
 ## Environment Details
 - **PHP**: 8.4
